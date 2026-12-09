@@ -2,6 +2,10 @@
     box-sizing: border-box;
 }
 
+:root {
+    --primary-color: #1ebfc1;
+}
+
 html {
     font-size: 62.5%;
 }
@@ -9,4 +13,73 @@ html {
 body {
     font-family: Poppins, sans-serif;
     font-size: 1.6rem;
+}
+
+/* ====================== Common ====================== */
+.main-content {
+    width: 1170px;
+    max-width: calc(100% - 48px);
+    margin-left: auto;
+    margin-right: auto;
+}
+
+a {
+    text-decoration: none;
+}
+
+/* ====================== Header ====================== */
+.header.fixed {
+    position: sticky;
+    top: -44px;
+}
+
+.header .body {
+    display: flex;
+    align-items: center;
+    padding: 52px 0 8px;
+}
+
+.header .nav-list {
+    display: flex;
+    gap: 40px;
+    margin-left: 235px;
+}
+
+.header .nav-list a {
+    font-weight: 400;
+    font-size: 1.6rem;
+    color: #2f3a3b;
+}
+
+.header .nav-list a:hover {
+    text-shadow: 1px 0 0 currentColor;
+}
+
+.header .cta-group {
+    margin-left: auto;
+}
+
+.header .sign-in-link {
+    font-weight: 400;
+    font-size: 1.6rem;
+    color: #494949;
+}
+
+.header .sign-up-btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    min-width: 108px;
+    height: 48px;
+    margin-left: 24px;
+    border: 1px solid currentColor;
+    border-radius: 6px;
+    font-weight: 600;
+    font-size: 1.6rem;
+    color: var(--primary-color);
+}
+
+.header .sign-up-btn:hover {
+    color: #fff;
+    background: var(--primary-color);
 }
