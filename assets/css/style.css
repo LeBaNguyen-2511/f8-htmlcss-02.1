@@ -27,10 +27,41 @@ a {
     text-decoration: none;
 }
 
+.heading.lv1 {
+    font-size: 6.2rem;
+    line-height: 1.16;
+    color: #0d1111;
+}
+
+.btn {
+    min-width: 186px;
+    height: 68px;
+    padding: 0;
+    border: none;
+    border-radius: 14px;
+    font-family: Poppins, sans-serif;
+    font-weight: 600;
+    font-size: 1.8rem;
+    line-height: 1;
+    color: #ffffff;
+    background: var(--primary-color);
+    box-shadow: 0px 10px 50px 0px #0000000d;
+}
+
+.btn:hover {
+    opacity: 0.9;
+    cursor: pointer;
+}
+
 /* ====================== Header ====================== */
+.header {
+    background: #fff;
+}
+
 .header.fixed {
     position: sticky;
     top: -44px;
+    z-index: 1;
 }
 
 .header .body {
@@ -80,6 +111,156 @@ a {
 }
 
 .header .sign-up-btn:hover {
+    color: #fff;
+    background: var(--primary-color);
+}
+
+/* ====================== Hero ====================== */
+.hero {
+    margin-top: 42px;
+}
+
+.hero .body {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero-content {
+    width: 40%;
+}
+
+.hero-content .title {
+    font-weight: 400;
+    font-size: 1.4rem;
+    line-height: 1;
+    color: #767e7e;
+}
+
+.hero-content .heading {
+    margin-top: 18px;
+    font-weight: 700;
+}
+
+.hero-content .desc {
+    width: 374px;
+    max-width: 100%;
+    margin-top: 46px;
+    font-weight: 400;
+    font-size: 1.8rem;
+    line-height: 1.78;
+    color: #9da6a5;
+}
+
+.hero-content .desc span {
+    white-space: nowrap;
+}
+
+.hero-content .cta-group {
+    display: flex;
+    margin-top: 52px;
+}
+
+.hero-content .play-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 62px;
+    height: 62px;
+    margin-left: 50px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0px 22px 50px 0px #0000000d;
+    cursor: pointer;
+}
+
+.hero-introduce {
+    position: relative;
+    width: 55%;
+}
+
+.hero-introduce .image {
+    display: block;
+    width: 576px;
+    height: 631px;
+    margin-left: auto;
+    object-fit: cover;
+    background: #e0f7f6;
+}
+
+.hero-introduce .course-quantity {
+    position: absolute;
+    left: 25px;
+    top: 149px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    width: 157px;
+    padding: 18px 25px;
+    border-radius: 18px;
+    background: #fefefd;
+    box-shadow: 0px 10px 80px 0px #0000000d;
+}
+
+.hero-introduce .avatar-group span,
+.hero-introduce .student-list span,
+.hero-introduce .schedules span,
+.hero-introduce .course-quantity .text-group {
+    font-weight: 500;
+    font-size: 1rem;
+    line-height: 1;
+    color: #0d1111;
+}
+
+.hero-introduce .schedules {
+    position: absolute;
+    left: 0;
+    bottom: 46px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 124px;
+    padding: 16px 25px 23px;
+    border-radius: 24px;
+    background: #FFFFFF;
+    box-shadow: 0px 10px 80px 0px #0000000D;
+}
+
+.hero-introduce .student-list {
+    position: absolute;
+    right: 45px;
+    bottom: 41px;
+    padding: 17px 35px;
+    border-radius: 24px;
+    background: #FEFEFD;
+    box-shadow: 0px 12px 80px 0px #0000000D;
+}
+
+.hero-introduce .avatar-group {
+    display: flex;
+    margin-top: 8px;
+}
+
+.hero-introduce .avatar-group img {
+    width: 33px;
+    height: 33px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.hero-introduce .avatar-group *:not(:first-child) {
+    margin-left: -7px;
+}
+
+.hero-introduce .avatar-group span {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 33px;
+    height: 33px;
+    border-radius: 50%;
     color: #fff;
     background: var(--primary-color);
 }
