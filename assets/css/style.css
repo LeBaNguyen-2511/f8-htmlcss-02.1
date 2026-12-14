@@ -475,3 +475,41 @@ a {
     border-radius: 50%;
     background: var(--primary-color);
 }
+
+/* ====================== Stats ====================== */
+.stats {
+    margin: 389px 0 264px;
+}
+
+.stats .body {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 862px;
+    margin: 0 auto;
+}
+
+.stats-item {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.stats-item .qty {
+    font-weight: 700;
+    font-size: 6.2rem;
+    line-height: 1.5;
+    color: #0d1111;
+}
+
+.stats-item .title {
+    margin-top: 11px;
+    font-weight: 400;
+    font-size: 1.8rem;
+    line-height: 1;
+    color: #767e7e;
+}
+
+/* ====================== Feedback ====================== */
+
