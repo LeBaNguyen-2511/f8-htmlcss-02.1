@@ -512,4 +512,118 @@ a {
 }
 
 /* ====================== Feedback ====================== */
+.feedback .body {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
 
+.feedback .content-block {
+    width: 36%;
+}
+
+.feedback-list {
+    display: flex;
+    overflow: hidden;
+}
+
+.feedback-item {
+    flex-shrink: 0;
+}
+
+.feedback-item blockquote {
+    max-width: 421px;
+    margin-top: 27px;
+    font-weight: 400;
+    font-size: 3.2rem;
+    line-height: 1.5;
+    color: #5d6564;
+}
+
+.feedback-item .name {
+    display: inline-block;
+    margin-top: 33px;
+    font-weight: 400;
+    font-size: 1.6rem;
+    color: #767e7e;
+}
+
+.feedback-item .name strong {
+    font-weight: 500;
+    color: #000000;
+}
+
+.feedback .cta-group {
+    display: flex;
+    gap: 30px;
+    margin-top: 52px;
+}
+
+.feedback .cta-group .arrow {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    border: none;
+    border-radius: 50%;
+    background: var(--primary-color);
+}
+
+.feedback .cta-group .arrow:hover {
+    opacity: 0.9;
+    cursor: pointer;
+}
+
+.feedback .media-block {
+    position: relative;
+    width: 58%;
+    height: 481px;
+}
+
+.feedback .media-block .avatar {
+    position: absolute;
+    border-radius: 50%;
+}
+
+.feedback .media-block .avatar-01 {
+    top: 0;
+    left: 144px;
+    width: 92px;
+    height: 92px;
+}
+
+.feedback .media-block .avatar-02 {
+    top: 19px;
+    right: 0;
+    width: 110px;
+    height: 110px;
+}
+
+.feedback .media-block .avatar-03 {
+    top: 258px;
+    left: 0;
+    width: 78px;
+    height: 78px;
+}
+
+.feedback .media-block .avatar-04 {
+    top: 107px;
+    right: 171px;
+    width: 235px;
+    height: 235px;
+}
+
+.feedback .media-block .avatar-05 {
+    bottom: 0;
+    left: 212px;
+    width: 78px;
+    height: 78px;
+}
+
+.feedback .media-block .avatar-06 {
+    bottom: 29px;
+    right: 32px;
+    width: 78px;
+    height: 78px;
+}
