@@ -7,6 +7,11 @@
     --text-color: #0d1111;
 }
 
+html,
+body {
+    scroll-behavior: smooth;
+}
+
 html {
     font-size: 62.5%;
 }
@@ -626,4 +631,83 @@ a {
     right: 32px;
     width: 78px;
     height: 78px;
+}
+
+/* ====================== Call to Action ====================== */
+.call-to-action {
+    padding: 76px 0 88px;
+    margin-top: 130px;
+    background: #def6f5;
+}
+
+.call-to-action .body {
+    display: flex;
+    align-items: center;
+}
+
+.call-to-action .content .desc {
+    margin-top: 18px;
+    font-weight: 400;
+    font-size: 1.8rem;
+    line-height: 1.5;
+    color: #767e7e;
+}
+
+.call-to-action .cta-button {
+    margin-left: 410px;
+}
+
+/* ====================== Footer ====================== */
+.footer {
+    padding: 131px 0 50px;
+}
+
+.footer .body .row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer .title {
+    font-weight: 500;
+    font-size: 1.8rem;
+    color: #2e2e2e;
+}
+
+.footer .list {
+    margin-top: 25px;
+}
+
+.footer .item a {
+    display: inline-block;
+    font-weight: 400;
+    font-size: 1.6rem;
+    line-height: 1.5;
+    color: #535353;
+}
+
+.footer .item:not(:first-child) a {
+    margin-top: 20px;
+}
+
+.footer .item .social {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.footer .social .icon {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 20px;
+    height: 20px;
+}
+
+.footer .body .copyright {
+    margin-top: 80px;
+    font-weight: 400;
+    font-size: 1.8rem;
+    line-height: 1.5;
+    color: #b0b5b4;
+    text-align: center;
 }
